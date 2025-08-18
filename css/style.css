@@ -1,0 +1,75 @@
+.bg-barcelona {
+  background-color: #004D98;
+}
+
+.text-barcelona {
+  color: #004D98;
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+footer {
+  background-color: #004D98;
+  color: white;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.alert {
+  margin-top: 15px;
+}
+
+.navbar {
+  background-color: #004D98;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  color: white ;
+}
+
+.navbar-nav .nav-link.active {
+  color: #ffcc00 ;
+}
+
+#carouselJogadores {
+  height: 400px; 
+  overflow: hidden;
+}
+
+
+#carouselJogadores .carousel-inner img {
+  object-fit: cover; 
+  height: 100%; 
+  width: 100%; 
+}
+
+
+@media (max-width: 768px) {
+  #carouselJogadores {
+    height: 300px; 
+  }
+}
+
+@media (max-width: 480px) {
+  #carouselJogadores {
+    height: 250px; 
+  }
+}
