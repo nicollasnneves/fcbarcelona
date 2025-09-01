@@ -2,7 +2,7 @@
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
-  <title>Contato - FC Barcelona</title>
+  <title>FC Barcelona - Contato</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
@@ -11,7 +11,11 @@
 
 <nav class="navbar navbar-expand-lg navbar-dark bg-barcelona">
   <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Barcelona FC</a>
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      FC Barcelona
+      <img src="img/barcelona.png.png" alt="Logo" width="40" height="40" class="ms-2">
+    </a>
+
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -20,6 +24,7 @@
         <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
         <li class="nav-item"><a class="nav-link" href="historia.html">História</a></li>
         <li class="nav-item"><a class="nav-link" href="jogadores.html">Jogadores</a></li>
+        <li class="nav-item"><a class="nav-link" href="curriculo.html">Currículo</a></li>
         <li class="nav-item"><a class="nav-link" href="titulos.html">Títulos</a></li>
         <li class="nav-item"><a class="nav-link active" href="contato.html">Contato</a></li>
       </ul>
@@ -29,32 +34,104 @@
 
 <nav class="mt-3 ms-3" aria-label="breadcrumb">
   <ol class="breadcrumb">
-    <li class="breadcrumb-item"><a href="index.html">Início</a></li>
     <li class="breadcrumb-item active">Contato</li>
   </ol>
 </nav>
 
-<div class="container mt-4">
-  <form>
-    <div class="mb-3">
-      <label class="form-label">Nome</label>
-      <input type="text" class="form-control">
-    </div>
-    <div class="mb-3">
-      <label class="form-label">E-mail</label>
-      <input type="email" class="form-control">
-    </div>
-    <div class="mb-3">
-      <label class="form-label">Mensagem</label>
-      <textarea class="form-control" rows="4"></textarea>
-    </div>
-    <button type="submit" class="btn btn-primary">Enviar</button>
-  </form>
-
-  <div class="alert alert-success mt-3" role="alert">
-    Obrigado pelo contato! Responderemos em breve.
+<div class="p-5 bg-barcelona text-white rounded-3">
+  <div class="container py-5">
+    <h1 class="display-5">Bem-vindo ao FC Barcelona</h1>
+    <p class="lead">Aqui você conhece tudo sobre o Barça, dentro e fora de campo.</p>
   </div>
 </div>
+
+<div class="container my-5">
+<div class="row">
+<div class="col-sm-12 col-md-6">
+  <form action=" " method="post">
+
+     <div class="form-group">
+    <label for="var_email">Email</label>
+    <input type="email" class="form-control" id="var_email" placeholder="Seu email">
+      </div>
+
+    <div class="form-group">
+    <label for="var_nome">Nome</label>
+    <input type="text" class="form-control" id="var_nome" placeholder="Seu nome" maxlength="100" minlength="10">
+      </div>
+
+      <div class="form-group">
+    <label for="var_idade">Idade</label>
+    <input type="number" class="form-control" id="var_idade" placeholder="Sua idade" max="120" min="8">
+  </div>
+
+  <div class="form-group">
+    <label for="var_data">Data de nascimento</label>
+    <input type="date" class="form-control" id="var_data">
+  </div>
+
+  <div class="form-group">
+    <label for="var_uf">Estado</label>
+    <select class="form-control" id="var_uf">
+      <option disabled selected>Escolha seu estado</option>
+      <option value="SP">São Paulo</option>
+      <option value="RJ">Rio de Janeiro</option>
+      <option value="MG">Minas Gerais</option>
+      <option value="RS">Rio Grande do Sul</option>
+      <option value="BA">Bahia</option>
+    </select>
+  </div>
+<h5>Estado Civil</h5>
+  <div class="form-check">
+  <input class="form-check-input" type="radio" name="estado_civil" id="solteiro" value="solteiro" checked>
+  <label class="form-check-label" for="solteiro">
+    Solteiro
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="estado_civil" id="casado" value="casado">
+  <label class="form-check-label" for="casado">
+    Casado
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="estado_civil" id="viuvo" value="viuvo">
+  <label class="form-check-label" for="viuvo">
+    Viúvo(a)
+  </label>
+</div>
+
+ <div class="form-group">
+    <label for="var_msg">Escreva sua mensagem aqui</label>
+    <textarea class="form-control" id="var_msg" rows="3" placeholder="Sua mensagem aqui">
+    </textarea>
+  </div>
+
+  <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="sim" id="var_news">
+  <label class="form-check-label" for="var_news">
+    Receber novidades por e-mail
+  </label>
+</div>
+
+<button type="submit" class="btn btn-primary my-3">Enviar</button>
+
+  </form>
+    </div>
+
+
+    <div class="col-sm-12 col-md-6">
+      <h3>Localização</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.686291279163!2d2.120244874796307!3d41.38089999639955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a498f576297baf%3A0x44f65330fe1b04b9!2sCamp%20Nou!5e0!3m2!1spt-BR!2sbr!4v1756128913173!5m2!1spt-BR!2sbr" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+    </div>
+      </div>
+        </div>
+
+<footer class="bg-barcelona text-white text-center py-3">
+  © 2025 FC Barcelona Fan Page
+</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
